@@ -1,0 +1,22 @@
+[project]
+name = "cv-workshop-2"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Sjaak ten Caat",email = "sjaak.ten.caat@capgemini.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+package-mode = false
+dependencies = [
+    "ipykernel (>=7.1.0,<8.0.0)",
+    "mlflow (>=3.5.1,<4.0.0)",
+    "ultralytics (>=8.3.222,<9.0.0)",
+    "ray[tune] (>=2.51.0,<3.0.0)",
+    "ipywidgets (>=8.1.7,<9.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
